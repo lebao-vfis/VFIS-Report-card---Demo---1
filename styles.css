@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+.page-container {
+  width: 210mm;
+  min-height: 297mm;
+  background-color: white;
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  margin: 0 auto;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  border-radius: 0.125rem;
+}
+
+@media print {
+  body {
+    background-color: white;
+    padding: 0;
+  }
+  .page-container {
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 2rem !important;
+    page-break-after: always;
+  }
+  .print\:hidden {
+    display: none !important;
+  }
+}

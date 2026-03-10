@@ -1,0 +1,9 @@
+{
+  "name": "static-report-card",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npx -y serve -l 3000",
+    "build": "mkdir -p dist && cp index.html styles.css script.js dist/"
+  }
+}
